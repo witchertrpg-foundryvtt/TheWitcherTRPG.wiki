@@ -1,4 +1,4 @@
-_Available from version 13.3.0_
+_Available from version 13.4.0_
 
 Players and Gamemasters can now use ip logging (log display not available yet)
 
